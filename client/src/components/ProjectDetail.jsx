@@ -16,7 +16,10 @@ export default function ProjectDetail({ project }) {
         <section aria-labelledby="detail-work"><h2 id="detail-work">What it includes</h2><ul>{project.highlights.map((highlight) => <li key={highlight}>{highlight}</li>)}</ul></section>
         <section aria-labelledby="detail-tech"><h2 id="detail-tech">Technologies</h2><div className="detail-tech-list">{project.technologies.map((tech) => <span className="skill-chip" key={tech}>{tech}</span>)}</div></section>
       </div>
-      <div className="detail-links"><a className="detail-primary-link" href={project.repository} target="_blank" rel="noreferrer">View repository on GitHub ↗</a></div>
+      <div className="detail-links">
+        {project.demo && <a className="detail-primary-link" href={project.demo} target="_blank" rel="noreferrer">Open live demo ↗</a>}
+        <a className={project.demo ? 'detail-secondary-link' : 'detail-primary-link'} href={project.repository} target="_blank" rel="noreferrer">View source on GitHub ↗</a>
+      </div>
       <div className="detail-navigation"><Link to="/#projects">← Back to selected projects</Link><Link to={`/projects/${nextProject.id}`}>Next: {nextProject.name} →</Link></div>
     </article>
   )

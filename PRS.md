@@ -111,6 +111,9 @@ Returns `201` when saved, `400` for invalid fields, `503` when MongoDB is unavai
 - Main sections render in the intended order and anchor links reach them.
 - Layout remains usable at mobile and desktop widths.
 - Profile, education, skills and achievements can be edited in `client/src/data/portfolio.js`; project copy, technology lists and links can be edited in `client/src/data/projects.js`.
+- The résumé section uses public portfolio data and can be printed or saved as PDF without exposing a source file containing private contact details.
+- Project cards and detail pages show verified live demo links where available and repository links for all projects.
+- Footer links navigate to their matching sections or pages; the email-copy button confirms when it copies the address.
 - All three project URLs load directly and survive refresh; browser back returns to the prior page.
 - Valid contact submissions are stored as MongoDB documents with timestamps when MongoDB is configured.
 - Invalid requests are rejected and the contact route is rate-limited.
