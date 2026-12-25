@@ -23,7 +23,7 @@ const footerColumns = [
   {
     title: 'Resources',
     links: [
-      { label: 'Résumé', href: '/#resume' },
+      { label: 'Résumé', href: '/priyanshu-resume.pdf' },
       { label: 'GitHub activity', href: '/#contributions-title' },
       { label: 'GitHub profile', href: 'https://github.com/priyanshu-p7', external: true },
     ],

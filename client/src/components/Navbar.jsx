@@ -9,7 +9,6 @@ export default function Navbar({ isProjectPage = false }) {
         <a href={`${home}#about`}>About</a>
         <a href={`${home}#projects`}>Projects</a>
         <a href={`${home}#education`}>Education</a>
-        <a href={`${home}#resume`}>Résumé</a>
         <a href={`${home}#contact`}>Contact</a>
       </nav>
       <a className="header-status" href={`${home}#contact`}><span /> Open to roles</a>

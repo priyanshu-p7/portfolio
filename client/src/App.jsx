@@ -8,7 +8,6 @@ import Skills from './components/Skills'
 import Achievements from './components/Achievements'
 import Projects from './components/Projects'
 import Education from './components/Education'
-import Resume from './components/Resume'
 import Contact from './components/Contact'
 import Footer from './components/Footer'
 import BbdCollegePapers from './pages/projects/BbdCollegePapers'
@@ -46,7 +45,6 @@ export default function App() {
           <Achievements />
           <Projects />
           <Education />
-          <Resume />
           <Contact />
         </>}
       </main>
