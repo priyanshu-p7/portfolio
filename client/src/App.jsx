@@ -23,7 +23,9 @@ const projectRoutes = {
 
 export default function App() {
   const path = window.location.pathname.replace(/\/+$/, '') || '/'
-  const route = projectRoutes[path]
+  // Support the current plural URL and older singular /project/:id links.
+  const projectMatch = path.match(/^\/projects?\/([^/]+)$/)
+  const route = projectMatch ? projectRoutes[`/projects/${projectMatch[1]}`] : projectRoutes[path]
   const isProjectPage = Boolean(route)
   const isNotFound = path !== '/' && !isProjectPage
   const Page = route?.Component

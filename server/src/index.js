@@ -9,7 +9,23 @@ import ContactMessage from './models/ContactMessage.js'
 
 const app = express()
 const port = Number(process.env.PORT || 5001)
-app.use(helmet())
+app.use(helmet({
+  contentSecurityPolicy: {
+    directives: {
+      defaultSrc: ["'self'"],
+      baseUri: ["'self'"],
+      connectSrc: ["'self'"],
+      fontSrc: ["'self'", 'https://fonts.gstatic.com'],
+      formAction: ["'self'", 'mailto:'],
+      frameAncestors: ["'self'"],
+      imgSrc: ["'self'", 'data:', 'https://ghchart.rshah.org'],
+      objectSrc: ["'none'"],
+      scriptSrc: ["'self'"],
+      scriptSrcAttr: ["'none'"],
+      styleSrc: ["'self'", "'unsafe-inline'", 'https://fonts.googleapis.com'],
+    },
+  },
+}))
 app.use(cors({ origin: process.env.CLIENT_ORIGIN || 'http://localhost:5173' }))
 app.use(express.json({ limit: '10kb' }))
 app.use('/api/contact', rateLimit({ windowMs: 15 * 60 * 1000, limit: 5, standardHeaders: 'draft-8', legacyHeaders: false }))
@@ -40,7 +56,16 @@ app.use((error, _req, res, _next) => {
 })
 
 const dist = fileURLToPath(new URL('../../client/dist/', import.meta.url))
+const indexFile = fileURLToPath(new URL('../../client/dist/index.html', import.meta.url))
 app.use(express.static(dist))
+// Express must return the Vite entry point for client-side project routes on
+// a first request or refresh. Keep this allowlist explicit so unknown /api
+// endpoints and unrelated paths do not receive the SPA document.
+app.get(['/', '/project/:projectId', '/projects/:projectId'], (_req, res, next) => {
+  res.sendFile(indexFile, (error) => {
+    if (error) next(error)
+  })
+})
 
 app.listen(port, () => console.log(`Portfolio API listening on http://localhost:${port}`))
 
