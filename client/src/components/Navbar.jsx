@@ -11,7 +11,7 @@ export default function Navbar({ isProjectPage = false, theme = 'light', onToggl
         <a href={`${home}#education`}>Education</a>
         <a href={`${home}#contact`}>Contact</a>
       </nav>
-      <a className="header-status" href={`${home}#contact`}><span /> Open to roles</a>
+      {/* <a className="header-status" href={`${home}#contact`}><span /> Open to roles</a> */}
       <button className="theme-toggle" type="button" onClick={onToggleTheme} aria-label={`Switch to ${theme === 'light' ? 'dark' : 'light'} theme`} title={`Switch to ${theme === 'light' ? 'dark' : 'light'} theme`}>{theme === 'light' ? '☾' : '☀'}</button>
     </header>
   )
