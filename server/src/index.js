@@ -1,3 +1,4 @@
+import { fileURLToPath } from 'node:url'
 import 'dotenv/config'
 import express from 'express'
 import cors from 'cors'
@@ -37,6 +38,9 @@ app.use((error, _req, res, _next) => {
   console.error(error.message)
   res.status(500).json({ error: 'Something went wrong.' })
 })
+
+const dist = fileURLToPath(new URL('../../client/dist/', import.meta.url))
+app.use(express.static(dist))
 
 app.listen(port, () => console.log(`Portfolio API listening on http://localhost:${port}`))
 
