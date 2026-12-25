@@ -1,0 +1,9 @@
+node_modules/
+**/node_modules/
+.env
+.env.*
+!**/.env.example
+client/dist/
+.vercel/
+.DS_Store
+profile-photo-preview.html
