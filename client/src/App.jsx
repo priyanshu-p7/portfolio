@@ -1,3 +1,4 @@
+import { useEffect, useState } from 'react'
 import './App.css'
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
@@ -22,6 +23,8 @@ const projectRoutes = {
 }
 
 export default function App() {
+  const [theme, setTheme] = useState(() => localStorage.getItem('portfolio-theme') || 'light')
+  useEffect(() => { document.documentElement.dataset.theme = theme; localStorage.setItem('portfolio-theme', theme) }, [theme])
   const path = window.location.pathname.replace(/\/+$/, '') || '/'
   // Support the current plural URL and older singular /project/:id links.
   const projectMatch = path.match(/^\/projects?\/([^/]+)$/)
@@ -34,7 +37,7 @@ export default function App() {
 
   return (
     <div className="page-frame" id="top">
-      <Navbar isProjectPage={isProjectPage || isNotFound} />
+      <Navbar isProjectPage={isProjectPage || isNotFound} theme={theme} onToggleTheme={() => setTheme(theme === 'light' ? 'dark' : 'light')} />
       <main>
         {isProjectPage ? <Page /> : isNotFound ? <NotFound /> : <>
           <Hero />

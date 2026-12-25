@@ -18,13 +18,15 @@
   --accent: #327653;
   --accent-dark: #23543b;
   --accent-wash: #edf4ee;
+  --coral: #d96d52;
   --mono: 'DM Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
 }
+:root[data-theme='dark'] { color-scheme:dark; color:#e8e6e0; background:#171715; --ink:#e8e6e0; --muted:#aaa79f; --soft:#858279; --line:#34332f; --surface:#22221f; --accent:#e58b6d; --accent-dark:#f0a184; --accent-wash:#30241f; }
 
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 90px; }
 body { margin: 0; min-width: 320px; }
 button, input, textarea { font: inherit; }
 a { color: inherit; }
-::selection { background: #d9ebdd; color: #17291e; }
+::selection { background: #f0c5b6; color: #34221d; }
 :focus-visible { outline: 3px solid #78aa89; outline-offset: 3px; }

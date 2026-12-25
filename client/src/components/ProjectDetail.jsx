@@ -14,6 +14,7 @@ export default function ProjectDetail({ project }) {
       <div className="detail-body">
         <section aria-labelledby="detail-overview"><h2 id="detail-overview">Overview</h2><p>{project.description}</p></section>
         <section aria-labelledby="detail-work"><h2 id="detail-work">What it includes</h2><ul>{project.highlights.map((highlight) => <li key={highlight}>{highlight}</li>)}</ul></section>
+        {project.workflow && <section aria-labelledby="detail-workflow"><h2 id="detail-workflow">Workflow &amp; implementation</h2><ul>{project.workflow.map((step) => <li key={step}>{step}</li>)}</ul></section>}
         <section aria-labelledby="detail-tech"><h2 id="detail-tech">Technologies</h2><div className="detail-tech-list">{project.technologies.map((tech) => <span className="skill-chip" key={tech}>{tech}</span>)}</div></section>
       </div>
       <div className="detail-links">
