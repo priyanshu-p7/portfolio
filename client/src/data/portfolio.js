@@ -9,7 +9,7 @@ export const profile = {
   links: [
     { label: 'GitHub', short: 'GH', href: 'https://github.com/priyanshu-p7' },
     { label: 'LinkedIn', short: 'in', href: 'https://www.linkedin.com/in/priyanshu-p7/' },
-    { label: 'Codolio', short: 'C', href: 'https://codolio.com/profile/CodeSage_7' },
+    { label: 'Codolio', short: 'C', href: 'https://codolio.com/profile/priyanshu-p7' },
     { label: 'Email', short: '@', href: 'mailto:priyanshukumar94460@gmail.com' },
   ],
 }
@@ -23,7 +23,7 @@ export const skillGroups = [
 ]
 
 export const achievements = [
-  { value: '350+', label: 'problems solved across LeetCode, Codeforces, and GFG' },
+  { value: '400+', label: 'problems solved across LeetCode, Codeforces, and GFG' },
   { value: '3rd place', label: 'Kalpathon hackathon at Akhil Jyot’25, BBDU' },
   { value: '3rd place', label: 'LetsUpgrade Frontend Hackathon' },
   { value: '1511', label: 'maximum LeetCode rating · Rookie level · top 43.7%' },
