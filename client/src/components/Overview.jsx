@@ -13,7 +13,7 @@ export default function Overview() {
       <div className="overview-list">{rows.map(([key, value]) => <div key={key}><span className="overview-key">{key}</span><span>{value}</span></div>)}</div>
       <div className="social-links" aria-label="Social links">
         {profile.links.map((link) => <a className="social-icon-button" key={link.label} href={link.href} target={link.href.startsWith('mailto:') ? undefined : '_blank'} rel={link.href.startsWith('mailto:') ? undefined : 'noreferrer'} aria-label={link.label} title={link.label}><span aria-hidden="true">{link.short}</span></a>)}
-        <a className="resume-button" href="/ResumeSE.pdf" target="_blank" rel="noreferrer">Resume ↗</a>
+        <a className="resume-button" href="/MyResume.pdf" target="_blank" rel="noreferrer">Resume ↗</a>
       </div>
     </section>
   )
