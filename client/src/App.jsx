@@ -14,12 +14,14 @@ import Footer from './components/Footer'
 import BbdCollegePapers from './pages/projects/BbdCollegePapers'
 import Eventify from './pages/projects/Eventify'
 import AiResumeAnalyser from './pages/projects/AiResumeAnalyser'
+import habitracker from './pages/projects/habitracker'
 import NotFound from './pages/NotFound'
 
 const projectRoutes = {
   '/projects/bbd-college-papers': { title: 'BBD College Papers', Component: BbdCollegePapers },
   '/projects/eventify': { title: 'Eventify', Component: Eventify },
   '/projects/ai-resume-analyser': { title: 'AI Resume Analyser', Component: AiResumeAnalyser },
+  '/projects/habitracker': { title: 'Habit Tracker', Component: habitracker },
 }
 
 export default function App() {

@@ -152,6 +152,24 @@
 .project-thumb span { font: 600 28px 'Playfair Display', Georgia, serif; letter-spacing: -1.7px; position: relative; z-index: 1; }
 .project-thumb i { position: absolute; bottom: 7px; left: 8px; font: 8px var(--mono); font-style: normal; opacity: .68; }
 .mint { background: linear-gradient(140deg,#e2f0e5,#c8dfcd); color: #31674a; }
+.rose { background: linear-gradient(140deg,#f4e4e8,#e8cbd3); color: #8b435b; }
+.sky { background: linear-gradient(140deg,#e3eef7,#c9ddef); color: #365e82; }
+.peach { background: linear-gradient(140deg,#f8e8df,#efd2bf); color: #925b3d; }
+.sage { background: linear-gradient(140deg,#e7ece0,#d2ddc7); color: #536b43; }
+.purple { background: linear-gradient(140deg,#eee3f5,#ddcbea); color: #70468c; }
+.teal { background: linear-gradient(140deg,#e0f0ed,#c2dfd9); color: #326d63; }
+.orange { background: linear-gradient(140deg,#faebdc,#f1d5b7); color: #985b26; }
+.pink { background: linear-gradient(140deg,#f8e5f1,#edcce2); color: #934b79; }
+.red { background: linear-gradient(140deg,#f5e2e2,#eacaca); color: #963e3e; }
+.indigo { background: linear-gradient(140deg,#e5e7f6,#ced2ed); color: #484e89; }
+.amber { background: linear-gradient(140deg,#f8f0d9,#ebdcae); color: #8a6b24; }
+.slate { background: linear-gradient(140deg,#e8ecf0,#d1d9e2); color: #475569; }
+.olive { background: linear-gradient(140deg,#edefdf,#dce1bf); color: #656e35; }
+.cyan { background: linear-gradient(140deg,#e0f2f5,#c2e4eb); color: #317582; }
+.coral { background: linear-gradient(140deg,#f8e4df,#efc9bf); color: #a05344; }
+.coffee { background: linear-gradient(140deg,#eee5df,#ddcbbf); color: #795548; }
+.blue { background: linear-gradient(140deg,#e2eaf8,#c8d7ef); color: #3c5d96; }
+.lemon { background: linear-gradient(140deg,#f7f5dd,#eae6b8); color: #7c752b; }
 .lavender { background: linear-gradient(140deg,#eae8f3,#d7d4e8); color: #4d456e; }
 .sand { background: linear-gradient(140deg,#f2ecdf,#e7dbc1); color: #776039; }
 .project-body { min-width: 0; }
